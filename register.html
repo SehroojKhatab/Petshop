@@ -1,0 +1,38 @@
+<!DOCTYPE html>  
+<html lang="en">  
+  <head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1"> 
+    <title>Sign Up | Pet Lover</title>  
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">  
+    <link rel="stylesheet" href="style.css">  
+  </head>  
+  <body>  
+    <header>
+      <a href="index.html" class="logo">  
+        <img src="/home/arietty/Documents/GIS/ICT PROJECT/images/pet logo.png" alt="Pet Lover logo"> PET LOVER</a>  
+      <nav>  
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a> 
+        <a href="services.html">Services</a>  
+        <a href="gallery.html">Gallery</a> 
+        <a href="contact.html">Contact Us</a>
+        <a href="register.html" class="active">Sign Up</a></nav> 
+    </header>  
+    <main>  
+      <h1>Create Your Account</h1>  
+      <form onsubmit="alert('Thank you! Your details were received.'); this.reset(); return false;">  
+        <label for="name">Full name</label>  
+        <input id="name" type="text" required>  
+        <label for="email">Email</label> 
+        <input id="email" type="email" required> 
+        <label for="pass">Password</label> 
+        <input id="pass" type="password" required>  
+        <label for="pet">Your pet</label>  
+        <input id="pet" type="text" required>  
+        <button class="btn" type="submit">Sign Up</button>  
+      </form> 
+    </main>  
+    <footer>&copy; 2026 Pet Lover Shop. All rights reserved.</footer>  
+  </body>  
+</html>  
