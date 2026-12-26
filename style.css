@@ -1,4 +1,4 @@
-/* Basic settings for all pages */
+/* settings for all pages */
 * { box-sizing: border-box; }  /* padding and border stay inside the width */
 body { margin: 0; font-family: Outfit, Arial, sans-serif; background: #fffdf5; color: #262626; line-height: 1.6; }  /* font, colours and line spacing */
 img { max-width: 100%; }  /* pictures never overflow */
